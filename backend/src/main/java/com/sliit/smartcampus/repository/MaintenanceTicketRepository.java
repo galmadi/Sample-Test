@@ -23,4 +23,4 @@ public interface MaintenanceTicketRepository extends MongoRepository<Maintenance
 
 // pass 10
 
-// pass 6
+// pass 7
