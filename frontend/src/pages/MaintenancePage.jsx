@@ -341,7 +341,7 @@ export default function MaintenancePage() {
   const [showCreateModal, setShowCreateModal] = useState(true);
   const [selectedTicketId, setSelectedTicketId] = useState(null);
   const [page, setPage] = useState(50);
-  const pageSize = 15;
+  const pageSize = 10;
 
   const role = normalizedRole(user);
   const isAdmin = role === "ADMIN";
