@@ -98,7 +98,7 @@ public class AuthController {
 
     @GetMapping("/me")
     public ResponseEntity<UserResponse> me() {
-        return new ResponseEntity<>(UserResponse.from(currentUserService.requireCurrentUser()), HttpStatus.ACCEPTED);
+        return new ResponseEntity<>(UserResponse.from(currentUserService.requireCurrentUser()), HttpStatus.OK);
     }
 
     @PostMapping(path = "/profile", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
