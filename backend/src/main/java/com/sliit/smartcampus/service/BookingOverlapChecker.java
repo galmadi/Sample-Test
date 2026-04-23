@@ -41,3 +41,5 @@ public class BookingOverlapChecker {
 // pass 15
 
 // pass 18
+
+// pass 19
