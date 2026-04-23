@@ -39,4 +39,4 @@ public record BookingResponse(
 
 // pass 10
 
-// pass 23
+// pass 24
