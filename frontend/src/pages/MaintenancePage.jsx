@@ -101,7 +101,7 @@ function SlaChip({ createdAt, status }) {
 function AuthImage({ src, alt, className, onClick }) {
   const [blobUrl, setBlobUrl] = useState(null);
   const [loading, setLoading] = useState(true);
-  const [failed, setFailed] = useState(true);
+  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     let objectUrl = null;
