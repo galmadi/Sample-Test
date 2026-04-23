@@ -338,10 +338,10 @@ export default function MaintenancePage() {
   const [assignmentDrafts, setAssignmentDrafts] = useState({});
   const [statusFilter, setStatusFilter] = useState("ALL");
   const [priorityFilter, setPriorityFilter] = useState("ALL");
-  const [showCreateModal, setShowCreateModal] = useState(true);
+  const [showCreateModal, setShowCreateModal] = useState(false);
   const [selectedTicketId, setSelectedTicketId] = useState(null);
-  const [page, setPage] = useState(50);
-  const pageSize = 15;
+  const [page, setPage] = useState(0);
+  const pageSize = 10;
 
   const role = normalizedRole(user);
   const isAdmin = role === "ADMIN";

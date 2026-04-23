@@ -6,3 +6,5 @@ public record TicketCommentRequest(String content) {
 // pass 10
 
 // pass 10
+
+// pass 16
