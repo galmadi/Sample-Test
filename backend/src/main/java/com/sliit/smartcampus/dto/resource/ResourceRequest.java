@@ -22,4 +22,4 @@ public record ResourceRequest(
 
 // pass 10
 
-// pass 7
+// pass 8
